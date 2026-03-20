@@ -1,0 +1,226 @@
+/*
+Theme Name: Solidarity Cashback
+Theme URI: https://solidarity.votredomaine.com
+Author: Solidarity Team
+Author URI: https://solidarity.votredomaine.com
+Description: Thème personnalisé pour l'app Solidarity Cashback avec intégration WooCommerce et API REST
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: solidarity
+*/
+
+/* Import Bootstrap pour le design */
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css');
+
+/* Variables Solidarity */
+:root {
+  --primary-color: #4f46e5;
+  --secondary-color: #db2777;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --dark-color: #1f2937;
+  --light-color: #f9fafb;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-color);
+}
+
+/* Header Solidarity */
+.solidarity-header {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 1rem 0;
+}
+
+.solidarity-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.solidarity-logo-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Navigation */
+.solidarity-nav {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+
+.solidarity-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.solidarity-nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Hero Section */
+.solidarity-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.solidarity-hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.solidarity-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* Association Cards */
+.solidarity-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.solidarity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.solidarity-card-header {
+  background: var(--primary-color);
+  color: white;
+  padding: 1rem;
+  font-weight: bold;
+}
+
+.solidarity-card-body {
+  padding: 1.5rem;
+}
+
+.association-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Cashback Badge */
+.cashback-badge {
+  background: var(--success-color);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+/* Shop Section */
+.solidarity-shop {
+  background: var(--light-color);
+  padding: 3rem 0;
+}
+
+.product-card {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-image {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.product-price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Footer */
+.solidarity-footer {
+  background: var(--dark-color);
+  color: white;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+/* WooCommerce Customization */
+.woocommerce {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.woocommerce-products-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.woocommerce-loop-product__title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--dark-color);
+}
+
+.woocommerce-loop-product__price {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.button.add_to_cart_button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.button.add_to_cart_button:hover {
+  background: #3730a3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .solidarity-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .solidarity-hero p {
+    font-size: 1rem;
+  }
+  
+  .solidarity-nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

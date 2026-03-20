@@ -1,0 +1,7 @@
+{
+  "name": "Solidarity Cashback Super-App",
+  "description": "Une plateforme multi-facettes pour le financement associatif via le cashback et les bons d'achat, incluant un navigateur solidaire et une gestion automatisée des CERFA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

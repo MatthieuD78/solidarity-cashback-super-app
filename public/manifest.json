@@ -1,0 +1,21 @@
+{
+    "name": "Solidarity Framework",
+    "short_name": "Solidarity",
+    "description": "Financez votre club à chaque achat du quotidien.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4f46e5",
+    "icons": [
+        {
+            "src": "https://picsum.photos/id/101/192/192",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://picsum.photos/id/101/512/512",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
